@@ -210,15 +210,15 @@ body:not(.simple) #pages{gap:clamp(12px,1.45vw,30px)}
 .fpot{width:min(620px,90%);display:flex;align-items:center;gap:10px}.bar2{flex:1;display:flex;gap:3px;height:42px}.bar2 i{border-radius:8px;background:var(--green);color:#fff;font:600 17px/42px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.bar2 .mine{background:var(--rust)}.mineword{font-size:17px;font-weight:650;color:var(--rust)}
 .fline{position:relative;width:min(760px,82%);height:48px}.fline .rail,.fline .paid{position:absolute;top:33px;height:5px;border-radius:3px;left:0;right:0;background:var(--axis)}.fline .paid{background:var(--rust)}.fline span{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}.fline span i{position:absolute;top:27px;width:17px;height:17px;border-radius:50%;background:#fffef9;border:4px solid var(--green)}.fline .on i{border-color:var(--rust);background:var(--rust)}.fline b{font-size:16px;white-space:nowrap}
 .fmonths{display:flex;align-items:flex-end;gap:8px;height:124px;background:#fffef9;border:1px solid var(--line);border-radius:14px;padding:14px 20px 34px;box-shadow:0 3px 14px #142f2514}.fmonths div{position:relative;width:38px;height:100%;display:flex;align-items:flex-end}.fmonths i{width:100%;background:#a9bfa6;border-radius:4px 4px 0 0}.fmonths .big i{background:var(--green)}.fmonths span{position:absolute;bottom:-24px;left:0;right:0;font-size:14px;color:var(--muted)}.fmonths .big span{color:var(--ink);font-weight:700}
-#filmBar{position:absolute;left:0;right:0;bottom:34px;padding:0 3vw;display:flex;align-items:center;gap:22px}.keys{display:flex;align-items:center;gap:9px}.keys .round{width:38px;height:38px;font-size:24px}.playbtn,#filmPlay{flex:none}
-#chapters{flex:1;display:flex;gap:10px;list-style:none;margin:0;padding:0}#chapters li{flex:1 1 0;min-width:0}#chapters button{width:100%;text-align:left;font-size:13.5px;color:var(--muted);line-height:1.2;padding:7px 0}#chapters .track{display:block;height:6px;border-radius:3px;background:#cfd6c8;overflow:hidden;margin-bottom:6px}#chapters .track i{display:block;height:100%;width:0;background:var(--green)}#chapters button:disabled{opacity:1;color:#8b9489}#chapters button:disabled .track{background:none;border:1px dashed #a7ada0}#chapters [aria-current=step]{color:var(--ink);font-weight:700}
-#filmSmall{position:absolute;bottom:9px;left:0;right:0;text-align:center;font-size:12.5px;color:var(--muted);margin:0}.film.over #filmAgain{color:var(--rust)}
-@media(max-width:1180px){#chapters .nm{display:none}#chapters [aria-current=step] .nm{display:block;white-space:nowrap}.hellotext{padding-left:4vw}}
+#filmBar{position:absolute;left:0;right:0;bottom:34px;padding:0 3vw;display:flex;align-items:center;gap:22px}.playbtn,#filmPlay{flex:none}
+
+#filmSmall{position:absolute;bottom:9px;left:0;right:0;text-align:center;font-size:12.5px;color:var(--muted);margin:0}
+@media(max-width:1180px){.hellotext{padding-left:4vw}}
 @media(max-height:760px) and (min-width:861px){#caption{font-size:30px}#filmNums b{font-size:27px}.ftiles li{padding:8px}.ftiles svg{width:30px;height:30px}}
 @media(max-width:860px){.simple{padding-bottom:0}.hello,.film{height:calc(100vh - 56px);height:calc(100dvh - 56px)}.hello{display:flex;flex-direction:column;align-items:stretch}#helloStage{height:38%;flex:none}.hellotext{padding:0 20px;max-width:none}.hellotext h1{font-size:34px;margin-bottom:14px}.hellotext .big{font-size:17px}.helloplay{margin:20px 0 14px;font-size:14px}
 #mode button{padding:7px 9px;font-size:12.5px}body:not(.simple) .brand span{display:none}#filmText{bottom:146px;padding:0 16px}#caption{font-size:27px}#filmNums{margin-top:14px}#filmNums>div{padding:0 12px}#filmNums b{font-size:22px}#filmNums span{font-size:13.5px}#filmShade{height:62%}#filmSub{font-size:16px}#filmNote{font-size:13px;margin-top:10px}#filmExtra{margin-bottom:14px}
 .ftiles{gap:7px}.ftiles li{width:calc(33.3% - 7px);padding:8px 4px;font-size:13px;gap:3px}.ftiles svg{width:26px;height:26px}#filmLabels span{font-size:12.5px;padding:5px 10px}.fmonths{gap:3px;padding:10px 10px 28px;height:104px}.fmonths div{width:23px}.fmonths span{font-size:10px;bottom:-19px}.fline b{font-size:12.5px}.fline{border-width:0 38px!important;width:94%}
-#filmBar{flex-wrap:wrap;gap:8px 14px;padding:0 16px;bottom:44px;justify-content:space-between}#chapters{order:-1;flex:1 0 100%;gap:5px}#chapters li{height:30px}#filmSmall{font-size:10.5px;padding:0 10px}#filmAgain{padding:8px 0}}
+#filmBar{flex-wrap:wrap;gap:8px 14px;padding:0 16px;bottom:44px;justify-content:space-between}#filmSmall{font-size:10.5px;padding:0 10px}}
 .film.tall #filmShade{height:62%}.fline{background:#fffef9;box-shadow:0 0 0 12px #fffef9;border:solid #fffef9;border-width:0 62px;border-radius:4px;margin:6px 0 12px}.fpot{margin-bottom:4px}
 
 /* the film: places, plan of the house, the week, the tries */
@@ -235,7 +235,7 @@ body:not(.simple) #pages{gap:clamp(12px,1.45vw,30px)}
 .planpage{width:min(1400px,94vw);margin:18px auto 0}.planpage h1{font-size:clamp(30px,2.8vw,42px);margin:0}.planpair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:16px;align-items:start}.planpair .card{margin:0}.planpage .pledge li{padding:6px 0}.planpage .sign{display:none}
 #planSteps{list-style:none;margin:6px 0 12px;padding:0}#planSteps li details{border-top:1px solid var(--line)}#planSteps>li:first-child details{border:0}#planSteps summary{display:flex;width:auto;margin:0;align-items:baseline;gap:12px;padding:9px 0;cursor:pointer;font-size:16px;list-style:none}#planSteps summary::-webkit-details-marker{display:none}#planSteps summary::before{content:'+';color:var(--rust);width:12px;font-weight:700}#planSteps [open]>summary::before{content:'\2212'}#planSteps summary span{margin-left:auto;color:var(--muted);font-size:14px;text-align:right}
 #planSteps .two{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:0 0 12px 24px;font-size:14.5px;line-height:1.45}#planSteps h4{margin:0 0 4px;font-size:14px;color:var(--rust)}#planSteps p{margin:0}#planSteps ul{margin:0;padding-left:16px}#planSteps ul li{border:0}
-@media(max-width:860px){.fplan text{display:none}.fplan ul,.wkey{font-size:12.5px;gap:4px 12px;margin-top:8px}.fmap{max-height:34vh}.fweeks{padding:10px 12px}.wbar .maybe span{font-size:0}.wbar .maybe span::after{content:'?';font-size:13px}#chapters li:nth-last-child(-n+3) .nm{position:absolute;right:0}#chapters li{position:relative}.wk{grid-template-columns:1fr;gap:4px;font-size:14px}.wbar{height:34px}.wbar i{font-size:11.5px}.ftries{grid-template-columns:repeat(16,16px);gap:4px;padding:9px 10px}.ftries svg{width:16px;height:17px}.fnext{flex-direction:column;gap:9px;width:100%}.fnext .btn{justify-content:center}.film.big #filmNums b{font-size:46px}.film.big #filmNums span{font-size:15px}.planpage{width:auto;margin:14px 14px 30px}.planpair{grid-template-columns:minmax(0,1fr);gap:14px}#planSteps .two{grid-template-columns:1fr;gap:10px;padding-left:0}.pair:has(label+label+label){grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.fplan text{display:none}.fplan ul,.wkey{font-size:12.5px;gap:4px 12px;margin-top:8px}.fmap{max-height:34vh}.fweeks{padding:10px 12px}.wbar .maybe span{font-size:0}.wbar .maybe span::after{content:'?';font-size:13px}.wk{grid-template-columns:1fr;gap:4px;font-size:14px}.wbar{height:34px}.wbar i{font-size:11.5px}.ftries{grid-template-columns:repeat(16,16px);gap:4px;padding:9px 10px}.ftries svg{width:16px;height:17px}.fnext{flex-direction:column;gap:9px;width:100%}.fnext .btn{justify-content:center}.film.big #filmNums b{font-size:46px}.film.big #filmNums span{font-size:15px}.planpage{width:auto;margin:14px 14px 30px}.planpair{grid-template-columns:minmax(0,1fr);gap:14px}#planSteps .two{grid-template-columns:1fr;gap:10px;padding-left:0}.pair:has(label+label+label){grid-template-columns:1fr 1fr}}
 
 /* one bar cut into parts; one question per screen */
 .fsplit{width:min(1000px,90vw);background:#fffef9;border:1px solid var(--line);border-radius:14px;padding:18px 24px 14px;text-align:left}.sbar{display:flex;gap:2px;height:42px}.sbar i{min-width:3px}.sbar i:first-child{border-radius:8px 0 0 8px}.sbar i:last-child{border-radius:0 8px 8px 0}
@@ -244,6 +244,17 @@ body:not(.simple) #pages{gap:clamp(12px,1.45vw,30px)}
 .pickone{display:block;font-size:15px;color:var(--muted)}.pickone select{display:block;width:100%;margin-top:8px;min-height:58px;font-size:19px;padding:0 14px}.ask .hintline{color:var(--ink)}
 @media(max-width:860px){.fsplit{padding:12px 13px 10px;width:100%}.sbar{height:28px}.fsplit ul{grid-template-columns:minmax(0,1fr);gap:4px;font-size:13px;margin-top:10px}.fsplit li i{width:12px;height:12px}.dots i{width:6px;height:6px}.dots{gap:3px}.dots .now{width:12px}}
 @media(max-width:860px){.wizard:has(.n4,.n5,.n6) #wizStage{height:14vh}.wizfoot .next{white-space:nowrap;padding-inline:14px}}
+
+/* the film's controls: one line to press and drag, with the chapters marked on it */
+#filmBar{gap:11px;align-items:center}.duo{display:flex;align-items:center;flex:none;border:1px solid var(--line);border-radius:24px;background:var(--card);height:40px}.duo .round{border:0;background:none;width:34px;height:38px;font-size:22px}.duo .round:hover{color:var(--rust)}.duo span{font-size:12.5px;color:var(--muted)}
+#filmLine{position:relative;flex:1;min-width:0;height:58px;margin:0 6px}#filmSeek{position:absolute;left:0;right:0;top:0;height:30px;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;border-radius:6px}#filmSeek .part{position:absolute;top:11px;height:8px;border-radius:3px;background:#cfd6c8;overflow:hidden}#filmSeek .part i{display:block;height:100%;width:0;background:var(--green)}#filmSeek:hover .part,.held #filmSeek .part{top:10px;height:10px}
+#filmKnob{position:absolute;top:15px;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--rust);border:2px solid #fff;box-shadow:0 1px 4px #142f2555;pointer-events:none}.held #filmKnob{width:24px;height:24px;margin:-12px 0 0 -12px}
+#chapters{list-style:none;margin:0;padding:0}#chapters li{position:absolute;top:29px}#chapters button{text-align:left;font-size:13px;line-height:1.15;color:var(--muted);padding:0 6px 0 0}#chapters li:last-child button{padding:0;white-space:nowrap}#chapters li:nth-last-child(2) button{padding-right:50px}#chapters button:hover{color:var(--ink);text-decoration:underline}#chapters [aria-current=step]{color:var(--ink);font-weight:700}#filmHere{display:none;font-size:13.5px}
+#filmSeek{outline-offset:0!important}#filmSeek.bymouse{outline:none}#filmTip{position:absolute;bottom:50px;transform:translateX(-50%);z-index:5;width:max-content;white-space:nowrap;background:var(--ink);color:#fff;border-radius:9px;padding:4px 13px 5px;font-size:13px;line-height:16.5px;text-align:center;pointer-events:none;box-shadow:0 3px 12px #142f2540}#filmTip b{display:block;font-size:13.5px}#filmTip span{display:block}
+#filmTime{flex:none;font-size:13.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.speed{flex:none;min-width:52px;height:36px;border:1px solid var(--line);border-radius:20px;background:var(--card);font-size:14px;font-weight:650;font-variant-numeric:tabular-nums}.speed:hover{border-color:var(--green)}#filmKeys{width:28px;height:28px;font-size:15px;color:var(--muted)}#filmHelp{position:absolute;right:3vw;bottom:66px;z-index:6;max-width:330px;margin:0;background:var(--ink);color:#fff;border-radius:9px;padding:11px 15px;font-size:13.5px;line-height:1.5}
+.playbtn.again:before{left:12px;top:8px;border:0;width:auto;height:auto;content:"\21BB";color:#fff;font:700 24px/28px Arial}.film.held #filmText *{transition:none}
+@media(max-width:1180px){#chapters{display:none}#filmHere{display:block;position:absolute;left:0;top:-9px;line-height:1}#filmLine{height:44px}#filmSeek{height:44px;top:4px}#filmSeek .part{top:18px}#filmSeek:hover .part,.held #filmSeek .part{top:17px}#filmKnob{top:22px}.duo.words span{display:none}}
+@media(max-width:860px){#filmBar{gap:0;bottom:43px;padding:0 16px;row-gap:2px}#filmLine{order:-1;flex:1 0 100%;margin:0}#filmKnob{width:22px;height:22px;margin:-11px 0 0 -11px}#filmText{bottom:154px}#filmTip{bottom:36px;padding:3px 11px}#filmTip span{display:none}.duo{height:42px}.duo .round{width:33px;height:40px}.duo span{font-size:12px}#filmTime{font-size:13px}.speed{min-width:46px;height:42px}#filmKeys,#filmHelp{display:none}}
 </style>
 </head>
 <body>
@@ -9162,8 +9173,12 @@ window.SunsteadWork = { open: openWork, rows, steps: k => stepsOf(rows().filter(
 (function () {
 'use strict';
 const U = window.SunsteadUI, ST = window.SunsteadStart, L = window.SunsteadLayout, { $, h, fill, D, P, usd, count, yn, inYear, list, lower, sentence, num, chip, sheet } = U;
-const SECONDS = 40, SPEED = [['slow', 'Slow', 0.5], ['normal', 'Normal', 1], ['fast', 'Fast', 2]], NUMBER = 30, W = 1000, H = 96;
-let on = false, base = null, worker = null, lines = null, films = new Map(), film = null, seed = 0, y = 0, end = 30, speed = 1, frame = 0, last = 0, token = 0, marks = [], stop0 = null;
+// How fast the films play: one choice for the film and for "Watch it happen", kept while this tab is open.
+const RATES = [0.75, 1, 1.5, 2], KEEP = 'sunstead-speed'; let rate = 1; try { const v = +sessionStorage.getItem(KEEP); if (RATES.includes(v)) rate = v; } catch (e) { /* no storage here: the choice lasts until the page closes */ }
+const setRate = v => { rate = v; try { sessionStorage.setItem(KEEP, v); } catch (e) { /* as above */ } for (const b of document.querySelectorAll('.speed')) dress(b); }, dress = b => { b.textContent = rate + '\u00D7'; b.setAttribute('aria-label', `Speed: ${rate} times. Change it`); };
+U.speed = { get: () => rate, set: v => { if (RATES.includes(v)) setRate(v); }, step: d => setRate(RATES[Math.max(0, Math.min(RATES.length - 1, RATES.indexOf(rate) + d))]), button: id => { const b = h('button', { type: 'button', class: 'speed', id, title: 'Speed', onclick: () => setRate(RATES[(RATES.indexOf(rate) + 1) % RATES.length]) }); dress(b); return b; } };
+const SECONDS = 40, NUMBER = 30, W = 1000, H = 96;
+let on = false, base = null, worker = null, lines = null, films = new Map(), film = null, seed = 0, y = 0, end = 30, frame = 0, last = 0, token = 0, marks = [], stop0 = null;
 const run = () => film, big = x => count(x >= 10000 ? Math.round(x / 1000) * 1000 : x >= 1000 ? Math.round(x / 100) * 100 : x >= 100 ? Math.round(x / 10) * 10 : Math.round(x));
 // The film ends a few years after most tries support themselves, so that later ones and most failures are in it too.
 function length() { const g = base.good, r = base.run, late = [r.lefY, g.lefY, g.moveInY].filter(num).map(v => v + 3); if (g.selfSustaining && num(g.selfSustaining.p90)) late.push(g.selfSustaining.p90 + 1); return Math.min(30, Math.max(12, Math.ceil(Math.max(0, ...late) || 30))); }
@@ -9201,13 +9216,13 @@ function nowText(at) {
 function shell() {
   const cell = (id, t) => h('div', { id: 'w-' + id }, h('b', null, '0'), h('span', null, t));
   fill($('live'), h('div', { class: 'counters' }, cell('people', 'people living there'), cell('fund', 'in the shared fund'), cell('hours', 'hours worked this quarter'), cell('built', 'houses built')), h('p', { id: 'nowLine', role: 'status', 'aria-live': 'off' }));
-  fill($('watchbar'), h('div', { class: 'spread', id: 'watchTop' }, h('div', { class: 'line' }, h('button', { type: 'button', id: 'watchPlay', class: 'playbtn', 'aria-label': 'Pause', onclick: () => frame || stop0 ? pause() : play() }), h('b', { id: 'watchTime' })), h('div', { class: 'line' }, h('div', { class: 'switch', role: 'group', 'aria-label': 'Speed' }, SPEED.map(([k, t, v]) => h('button', { type: 'button', 'data-speed': k, 'aria-pressed': speed === v, onclick: e => { speed = v; for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); } }, t))), h('button', { type: 'button', class: 'btn', id: 'watchClose', onclick: () => close() }, 'Back to the answer'))),
+  fill($('watchbar'), h('div', { class: 'spread', id: 'watchTop' }, h('div', { class: 'line' }, h('button', { type: 'button', id: 'watchPlay', class: 'playbtn', 'aria-label': 'Pause', onclick: () => frame || stop0 ? pause() : play() }), h('b', { id: 'watchTime' })), h('div', { class: 'line' }, U.speed.button('watchSpeed'), h('button', { type: 'button', class: 'btn', id: 'watchClose', onclick: () => close() }, 'Back to the answer'))),
     h('div', { id: 'lane' }, h('div', { id: 'laneMarks', 'aria-hidden': 'true' }), h('input', { type: 'range', id: 'watchScrub', min: 0, max: Math.round(end * 4), step: 1, value: 0, 'aria-label': 'Year', oninput: e => { pause(); seek(e.target.value / 4); } })),
     h('div', { class: 'spread futhead' }, h('p', { id: 'futuresSay' }, 'Running the same plan again and again\u2026'), h('div', { class: 'line', id: 'luck' })),
     h('div', { id: 'strip' }), h('div', { class: 'spread eyebrow dim', 'aria-hidden': 'true' }, h('span', null, 'First meeting'), h('span', null, 'People living there, one line for each try'), h('span', null, 'Year ' + end)));
 }
 function open() {
-  if (!U.result() || on) return; ST.open('village'); base = U.result(); on = true; ST.stop(); $('tab-village').classList.add('watching'); end = length(); films = new Map([[base.run.seed, base.run]]); lines = null; speed = 1;
+  if (!U.result() || on) return; ST.open('village'); base = U.result(); on = true; ST.stop(); $('tab-village').classList.add('watching'); end = length(); films = new Map([[base.run.seed, base.run]]); lines = null;
   for (const [id, host] of [['live', 'stage'], ['watchbar', 'board']]) if (!$(id)) $(host).append(h('div', { id })); for (const id of ['side', 'moments', 'others', 'transport']) if ($(id)) $(id).inert = true;
   shell(); show(base.run); seek(0); fetch(); scrollTo(0, 0); $('watchPlay').focus({ preventScroll: true }); play();
 }
@@ -9227,8 +9242,8 @@ function seek(to) {
 }
 function play() {
   if (!on) return; if (y >= end - 0.01) y = 0; $('watchPlay').classList.add('on'); $('watchPlay').setAttribute('aria-label', 'Pause');
-  if (ST.calm) { stop0 = setInterval(() => { seek(Math.floor(y * 4 + 1e-6) / 4 + 0.25); if (y >= end) pause(); }, SECONDS * 250 / end / speed); return; } // no motion wanted: one still a quarter
-  last = 0; ST.scene().alive(true); const f = t => { if (!on) return; const d = last ? Math.min(0.1, (t - last) / 1000) : 0; last = t; seek(y + d * end / SECONDS * speed); if (y >= end) { frame = 0; pause(); } else frame = requestAnimationFrame(f); }; frame = requestAnimationFrame(f);
+  if (ST.calm) { stop0 = setInterval(() => { seek(Math.floor(y * 4 + 1e-6) / 4 + 0.25); if (y >= end) pause(); }, SECONDS * 250 / end / rate); return; } // no motion wanted: one still a quarter
+  last = 0; ST.scene().alive(true); const f = t => { if (!on) return; const d = last ? Math.min(0.1, (t - last) / 1000) : 0; last = t; seek(y + d * end / SECONDS * rate); if (y >= end) { frame = 0; pause(); } else frame = requestAnimationFrame(f); }; frame = requestAnimationFrame(f);
 }
 function pause() { cancelAnimationFrame(frame); frame = 0; clearInterval(stop0); stop0 = null; if (ST.scene()) ST.scene().alive(false); const b = $('watchPlay'); if (b) { b.classList.remove('on'); b.setAttribute('aria-label', 'Play'); } }
 
@@ -9401,7 +9416,7 @@ function script() {
       edge ? { say: 'It is on the edge: if prices rise or pay falls, money gets tight.', sub: 'This is a computer\u2019s guess. Real groups may do better or worse.', year: whole, dur: 8 } : { say: 'This is a computer\u2019s guess. Real groups may do better or worse.', year: whole, dur: 6 }].filter(Boolean) });
   }
   // --- What next
-  C.push({ id: 'next', name: 'What next', shot: all(), beats: [{ say: 'What would you like to do now?', below: true, sub: 'Nobody can sign up here yet, and nothing has been tested on real land.', extra: () => h('div', { class: 'fnext' }, h('button', { type: 'button', class: 'btn primary', id: 'nextPlan', onclick: () => ST.open('plan') }, 'See the plan step by step'), h('button', { type: 'button', class: 'btn', id: 'nextAsk', onclick: () => ST.ask() }, 'Change my answers'), h('button', { type: 'button', class: 'btn', id: 'nextAll', onclick: () => ST.mode('advanced') }, 'See everything (Advanced)')), year: whole, dur: 5 }] });
+  C.push({ id: 'next', name: 'What next', shot: all(), beats: [{ say: 'What would you like to do now?', below: true, sub: 'Nobody can sign up here yet, and nothing has been tested on real land.', extra: () => h('div', { class: 'fnext' }, h('button', { type: 'button', class: 'btn primary', id: 'nextPlan', onclick: () => ST.open('plan') }, 'See the plan step by step'), h('button', { type: 'button', class: 'btn', id: 'nextAsk', onclick: () => ST.ask() }, 'Change my answers'), h('button', { type: 'button', class: 'btn', id: 'nextAll', onclick: () => ST.mode('advanced') }, 'See everything (Advanced)')), year: whole, dur: 8 }] });
   return [...DOTS.map(([id, name]) => C.find(c => c.id === id) || { id, name, beats: [] })];
 }
 const DOTS = [['idea', 'The idea'], ['cost', 'What it costs'], ['house', 'Your house'], ['food', 'Food'], ['power', 'Power and water'], ['time', 'Your time'], ['build', 'Building it'], ['risk', 'What can go wrong'], ['next', 'What next']];
@@ -9481,7 +9496,7 @@ function hello() {
 function planScreen() {
   if (!U.result()) { fill($('simple'), h('div', { class: 'film wait' }, h('div', { class: 'hellotext' }, h('h1', { tabindex: -1 }, 'Working out your village\u2026')))); return; }
   const x = U.current(); if (!x.me) { ST.open('film'); return; }
-  const list0 = window.SunsteadPath.short(), one = e => { if (e.target.open) for (const d of $('planSteps').querySelectorAll('details')) if (d !== e.target) d.open = false; };
+  const list0 = window.SunsteadPath.short(), one = e => { if (e.target.open && $('planSteps')) for (const d of $('planSteps').querySelectorAll('details')) if (d !== e.target) d.open = false; };
   fill($('simple'), h('div', { class: 'planpage' }, h('div', { class: 'spread' }, h('h1', { tabindex: -1, id: 'planHead' }, 'Your plan, step by step'), h('div', { class: 'line' }, h('button', { type: 'button', class: 'linky', id: 'planFilm', onclick: () => ST.open('film') }, 'Back to the film'), h('button', { type: 'button', class: 'linky', id: 'planAsk', onclick: () => ST.ask() }, 'Change my answers'))),
     h('div', { class: 'planpair' }, ST.pledge(x), h('div', { class: 'card' }, h('h3', null, 'What happens, in order'), h('ol', { id: 'planSteps' }, list0.map((p, i) => h('li', null, h('details', { 'data-phase': p.id, open: i === 0, ontoggle: one }, h('summary', null, h('b', null, p.name), h('span', null, p.from < 0.05 ? 'From the first meeting' : p.to === null ? `From ${span(p.from)} on` : `After ${span(p.from)}`)),
       h('div', { class: 'two' }, h('div', null, h('h4', null, 'What you do'), h('p', null, p.you)), h('div', null, h('h4', null, 'What the village does'), h('ul', null, p.village.map(([t, w]) => h('li', null, t))))))))), h('p', { class: 'small' }, 'Times are counted from the first meeting. A computer model, not a promise.'), h('button', { type: 'button', class: 'btn primary', id: 'planAll', onclick: () => U.openWork() }, 'See every material, hour and cost (Advanced)')))));
@@ -9489,21 +9504,27 @@ function planScreen() {
 
 // ---------- the player ----------
 let on = false, ci = 0, bi = 0, t = 0, playing = false, raf = 0, last = 0, cam = null, to = null, fade = 1, dark = 0, rest = 1, yearNow = null, base = null, ended = false;
+// The time line: where every sentence starts, in seconds at normal speed. held: a finger or the mouse has the handle.
+let starts = [], total = 0, held = false, sought = false, wasOn = false, drawnAt = 0, shown = '';
 const beat = () => chapters[ci].beats[bi], PACE = 0.75, DUR = b => (b.dur || 6.5) * PACE, live = i => i.beats.length > 0;
 function aim(s) { cam = s; const w = ST.scene(); if (w && w.shoot) w.shoot(s); }
 // The camera: one view for each chapter, all from the same direction. A new chapter fades out, cuts, and comes
 // a little closer; then it rests while the captions change. With reduced motion it only cuts.
 const FADE = 0.3, CLOSER = 3, NEAR = 1.1, smooth = k => k * k * (3 - 2 * k), view = i => ({ ...chapters[i].shot, az: AZ, el: EL, box: BOX(chapters[i]) });
 function look() { const k = 1 + (NEAR - 1) * (1 - smooth(rest)); aim({ ...to, w: to.w * k, h: to.h * k, night: dark }); }
-function cut() { to = view(ci); rest = calm ? 1 : 0; dark = beat().night || 0; yearNow = null; year(beat()); look(); labels(); }
+function cut() { to = view(ci); rest = calm || sought ? 1 : 0; sought = false; drawnAt = 0; dark = beat().night || 0; yearNow = null; year(beat()); look(); labels(); }
 function open() {
   on = true; base = null; if (!ST.ready() || !U.result()) return waiting();
-  base = U.result(); chapters = script(); ended = false;
+  base = U.result(); chapters = script(); ended = false; held = false; shown = ''; total = 0; starts = chapters.map(c => c.beats.map(b => { const at = total; total += DUR(b); return at; }));
   fill($('simple'), h('div', { class: 'film', id: 'film' }, h('div', { id: 'filmStage', 'aria-hidden': 'true' }), h('div', { id: 'filmLabels', 'aria-hidden': 'true' }), h('div', { id: 'filmShade', 'aria-hidden': 'true' }),
     h('div', { id: 'filmText' }, h('div', { id: 'filmExtra' }), h('h1', { id: 'caption', 'aria-live': 'polite', tabindex: -1 }), h('p', { id: 'filmSub' }), h('div', { id: 'filmNums' }), h('p', { id: 'filmNote' })),
-    h('div', { id: 'filmBar' }, h('div', { class: 'keys' }, key('filmBack', '\u2039', 'Back', () => step(-1)), h('button', { type: 'button', class: 'playbtn', id: 'filmPlay', onclick: () => playing ? pause() : play() }), key('filmNext', '\u203A', 'Next', () => step(1))),
-      h('ol', { id: 'chapters' }, chapters.map((c, i) => h('li', null, h('button', { type: 'button', 'data-chapter': c.id, disabled: !live(c), title: live(c) ? null : 'Not made yet', onclick: () => go(i, 0, true) }, h('span', { class: 'track' }, h('i')), h('span', { class: 'nm' }, c.name))))), h('button', { type: 'button', class: 'linky', id: 'filmAgain', onclick: () => go(firstLive(), 0, true) }, 'Replay')), h('p', { id: 'filmSmall' }, `A drawing, not to scale${plan.every ? '; not every field is drawn' : '; not every field, panel, well and tank is drawn'}. Numbers from a computer model, not a promise.`)));
-  ST.show($('filmStage'), 0); cam = to = null; yearNow = null; go(firstLive(), 0, true); $('filmPlay').focus({ preventScroll: true }); if (!raf) raf = requestAnimationFrame(tick);
+    h('div', { id: 'filmBar' }, h('button', { type: 'button', class: 'playbtn', id: 'filmPlay', title: KEYS, onclick: () => playing ? pause() : play() }),
+      h('div', { class: 'duo', role: 'group', 'aria-label': 'Ten seconds' }, key('filmLess', '\u2212', 'Back 10 seconds', () => seek(now() - 10)), h('span', { 'aria-hidden': 'true' }, '10 s'), key('filmMore', '+', 'Forward 10 seconds', () => seek(now() + 10))),
+      h('div', { class: 'duo words', role: 'group', 'aria-label': 'Caption' }, key('filmBack', '\u2039', 'Previous caption', () => step(-1)), h('span', { 'aria-hidden': 'true' }, 'Caption'), key('filmNext', '\u203A', 'Next caption', () => step(1))),
+      h('div', { id: 'filmLine' }, h('b', { id: 'filmHere', 'aria-hidden': 'true' }), h('div', { id: 'filmSeek', role: 'slider', tabindex: 0, 'aria-label': 'Place in the film', 'aria-valuemin': 0, 'aria-valuemax': Math.round(total) }, chapters.map((c, i) => live(c) ? h('i', { class: 'part', 'data-part': c.id, style: `left:${starts[i][0] / total * 100}%;width:calc(${long(i) / total * 100}% - ${i < chapters.length - 1 ? 3 : 0}px)` }, h('i')) : null), h('i', { id: 'filmKnob' })),
+        h('ol', { id: 'chapters' }, chapters.map((c, i) => live(c) ? h('li', { style: i === chapters.length - 1 ? 'right:0' : `left:${starts[i][0] / total * 100}%;width:${long(i) / total * 100}%` }, h('button', { type: 'button', 'data-chapter': c.id, onclick: () => seek(starts[i][0]) }, c.name)) : null)), h('div', { id: 'filmTip', hidden: true, 'aria-hidden': 'true' }, h('b'), h('span'))),
+      h('span', { id: 'filmTime' }), U.speed.button('filmSpeed'), h('button', { type: 'button', class: 'round', id: 'filmKeys', title: KEYS, 'aria-label': KEYS, onclick: e => { const p = $('filmHelp'); p.hidden = !p.hidden; e.currentTarget.setAttribute('aria-expanded', String(!p.hidden)); } }, '?'), h('p', { id: 'filmHelp', role: 'status', hidden: true }, KEYS)), h('p', { id: 'filmSmall' }, `A drawing, not to scale${plan.every ? '; not every field is drawn' : '; not every field, panel, well and tank is drawn'}. Numbers from a computer model, not a promise.`)));
+  ST.show($('filmStage'), 0); cam = to = null; yearNow = null; grip(); go(firstLive(), 0, true); $('filmPlay').focus({ preventScroll: true }); if (!raf) raf = requestAnimationFrame(tick);
 }
 const key = (id, sign, name, f) => h('button', { type: 'button', class: 'round', id, 'aria-label': name, onclick: f }, sign), firstLive = () => chapters.findIndex(live);
 function waiting() {
@@ -9511,52 +9532,85 @@ function waiting() {
   const f = () => { if (!on || !$('filmWait')) return; if (ST.ready() && U.result()) return open(); const v = ST.view(); $('filmWait').textContent = v && v.total ? `Trying places with your answers: ${count(v.checked)} of ${count(v.total)} done.` : 'This can take a minute.'; setTimeout(f, 200); }; f();
 }
 function close() { on = false; cancelAnimationFrame(raf); raf = 0; playing = false; }
-function go(c, b, start, now) {
-  const other = c !== ci || !to; ended = false; $('film').classList.remove('over'); ci = c; bi = b; t = 0; const B = beat(), film = $('film');
+function go(c, b, start, now, at) {
+  const other = c !== ci || !to; over(false); ci = c; bi = b; t = at || 0; const B = beat(), film = $('film');
   words(B); film.classList.toggle('night', !!B.night); film.classList.toggle('cover', !!B.cover); film.classList.toggle('big', !!B.big); film.classList.toggle('below', !!B.below); film.classList.toggle('tall', !!((B.extra || B.note || B.sub) && B.nums));
-  if (now || calm || !cam) { fade = 1; stageFade(); cut(); if (now) { rest = 1; look(); labels(); } } else if (other) { fade = -1; $('filmLabels').hidden = true; } else if (fade >= 0) { year(B); labels(); }
+  if (now || !cam || calm && other) { fade = 1; stageFade(); cut(); if (now) { rest = 1; look(); labels(); } } else if (other) { fade = fade < 0 ? fade : -fade; $('filmLabels').hidden = true; } else if (fade >= 0) { if (calm && dark !== (B.night || 0)) { dark = B.night || 0; look(); } year(B); labels(); }
   if (start) play(); bars();
 }
 const stageFade = () => { $('filmStage').style.opacity = Math.abs(fade); };
 function words(B) {
   const box = $('filmText'); fill($('filmExtra'), B.extra ? B.extra() : null); $('caption').textContent = B.say; $('filmSub').textContent = B.sub || ''; $('filmNote').textContent = B.note || '';
-  fill($('filmNums'), (B.nums || []).filter(Boolean).map(([v, s]) => h('div', null, h('b', null, v), h('span', null, s)))); if (!calm) { box.classList.remove('in'); void box.offsetWidth; box.classList.add('in'); }
+  fill($('filmNums'), (B.nums || []).filter(Boolean).map(([v, s]) => h('div', null, h('b', null, v), h('span', null, s)))); box.classList.toggle('held', held); if (held) box.classList.remove('in'); else if (!calm) { box.classList.remove('in'); void box.offsetWidth; box.classList.add('in'); }
   fill($('filmLabels'), (B.labels || []).map(([, s]) => h('span', null, s)), B.labels ? h('i', { class: 'wires' }) : null);
 }
-function year(B) { const y = Array.isArray(B.year) ? B.year[0] + (B.year[1] - B.year[0]) * (calm ? 1 : Math.min(1, t / DUR(B) / (B.hold || 0.9))) : B.year; if (y !== yearNow) { yearNow = y; ST.scene().set(y); } }
+function year(B) { const y = Array.isArray(B.year) ? B.year[0] + (B.year[1] - B.year[0]) * (calm ? 1 : Math.min(1, t / DUR(B) / (B.hold || 0.9))) : B.year; if (y === yearNow || held && performance.now() - drawnAt < 220) return; drawnAt = performance.now(); yearNow = y; ST.scene().set(y); }
 // Labels keep pointing at their part of the house while the camera moves.
 function labels() {
   const B = beat(), w = ST.scene(), host = $('filmLabels'); if (!B.labels || !w.project || fade < 0) { host.hidden = true; return; } host.hidden = false; const W = host.clientWidth, small = W < 861, lines = [];
   B.labels.forEach(([p, , dx, dy], i) => { const [x, y] = w.project(...p), e = host.children[i], k = small ? 0.42 : 1, half = e.offsetWidth / 2, X = Math.max(half + 6, Math.min(W - half - 6, x + dx * k)), Y = y + dy * (small ? 0.75 : 1); e.style.transform = `translate(${X - half}px,${Y - e.offsetHeight / 2}px)`; lines.push(`<path d="M${x.toFixed(1)},${y.toFixed(1)}L${X.toFixed(1)},${Y.toFixed(1)}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4"/>`); });
   host.querySelector('.wires').innerHTML = `<svg width="${W}" height="${host.clientHeight}">${lines.join('')}</svg>`;
 }
-function bars() { const c = chapters[ci], sum = c.beats.reduce((a, b) => a + DUR(b), 0), was = c.beats.slice(0, bi).reduce((a, b) => a + DUR(b), 0); [...$('chapters').children].forEach((li, i) => { li.firstChild.setAttribute('aria-current', i === ci ? 'step' : 'false'); li.querySelector('.track i').style.width = (i < ci && live(chapters[i]) ? 100 : i === ci ? Math.min(100, (was + t) / sum * 100) : 0) + '%'; }); }
+const long = i => chapters[i].beats.reduce((a, b) => a + DUR(b), 0), now = () => starts[ci][bi] + Math.min(t, DUR(beat()));
+const clock = v => `${Math.floor(v / 60)}:${String(Math.floor(v % 60)).padStart(2, '0')}`, spoken = v => { v = Math.floor(v); const m = Math.floor(v / 60), z = v % 60; return [m ? `${m} ${m === 1 ? 'minute' : 'minutes'}` : '', z || !m ? `${z} ${z === 1 ? 'second' : 'seconds'}` : ''].filter(Boolean).join(' '); };
+const KEYS = 'Keys: space plays and pauses. Left and right move 5 seconds, with Shift a chapter. Up and down change the speed. Home and End go to the start and the end. 1 to 9 open a chapter.';
+function bars() {
+  const at = now(), line = $('filmSeek'); for (const e of line.querySelectorAll('.part')) { const i = chapters.findIndex(c => c.id === e.dataset.part); e.firstChild.style.width = Math.max(0, Math.min(1, (at - starts[i][0]) / long(i))) * 100 + '%'; } $('filmKnob').style.left = at / total * 100 + '%';
+  const s = `${clock(at + 0.01)} / ${clock(total + 0.01)}|${ci}`; if (s === shown) return; shown = s; $('filmTime').textContent = s.split('|')[0]; $('filmHere').textContent = chapters[ci].name; line.setAttribute('aria-valuenow', Math.floor(at + 0.01)); line.setAttribute('aria-valuetext', `${spoken(at + 0.01)} of ${spoken(total + 0.01)}, chapter ${chapters[ci].name}`); for (const b of $('chapters').querySelectorAll('button')) b.setAttribute('aria-current', b.dataset.chapter === chapters[ci].id ? 'step' : 'false');
+}
+// The chapter, the sentence and the seconds into it at a moment of the film.
+function place(v) { let c = 0, b = 0; starts.forEach((l, i) => l.forEach((q, k) => { if (q <= v + 1e-6) { c = i; b = k; } })); return [c, b, Math.max(0, v - starts[c][b])]; }
+// Jump to a moment. Inside a chapter the view stays; into another one it fades, cuts and is at rest at once.
+function seek(v) {
+  if (!on || !chapters.length) return; v = Math.max(0, Math.min(total, v)); const [c, b, at] = place(v); if (c !== ci) sought = true;
+  if (c !== ci || b !== bi) go(c, b, false, false, at); else { over(false); t = at; if (fade >= 0) year(beat()); bars(); }
+  if (v >= total - 0.01) finish();
+}
+const chapter = d => { const i = ci + d; if (i < 0) seek(0); else if (i >= chapters.length) seek(total); else seek(starts[i][0]); };
+// The handle: press anywhere on the line, drag, let go. The film goes on, or stays still, as it did before.
+function grip() {
+  const line = $('filmSeek'), host = $('filmLine'), tip = $('filmTip'), at = e => { const r = line.getBoundingClientRect(); return Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * total; };
+  const tell = v => { const [c, b] = place(v), w = host.clientWidth; tip.hidden = false; tip.firstChild.textContent = `${chapters[c].name} \u00B7 ${clock(v + 0.01)}`; tip.lastChild.textContent = chapters[c].beats[b].say; const half = tip.offsetWidth / 2, edge = innerWidth < 861 ? 0 : -60; tip.style.left = Math.max(half + edge, Math.min(w - half - edge, v / total * w)) + 'px'; };
+  line.onpointerdown = e => { if (e.button) return; e.preventDefault(); line.focus({ preventScroll: true }); line.classList.add('bymouse'); try { line.setPointerCapture(e.pointerId); } catch (x) { /* the pointer has gone already */ } wasOn = playing; held = true; $('film').classList.add('held'); $('caption').setAttribute('aria-live', 'off'); seek(at(e)); tell(at(e)); };
+  line.onpointermove = e => { if (held) seek(at(e)); if (held || e.pointerType === 'mouse') tell(at(e)); };
+  line.onkeydown = line.onblur = () => line.classList.remove('bymouse');
+  line.onpointerleave = () => { if (!held) tip.hidden = true; };
+  line.onpointerup = line.onpointercancel = () => { if (!held) return; held = false; tip.hidden = true; $('film').classList.remove('held'); $('caption').setAttribute('aria-live', 'polite'); drawnAt = 0; if (fade >= 0) year(beat()); if (wasOn && !ended && !playing) play(); };
+}
 function tick(now) { raf = 0; if (!on || !$('film')) return; const dt = last ? Math.min(0.1, (now - last) / 1000) : 0; last = now; advance(dt); raf = requestAnimationFrame(tick); }
 // fade runs from -1 (the old view, still clear) through 0 (the cut) to 1 (the new view).
 function advance(dt) {
-  if (playing) { t += dt; if (t >= DUR(beat()) && !step(1, true)) t = DUR(beat()); }
+  dt *= U.speed.get(); if (playing && !held) { t += dt; if (t >= DUR(beat()) && !step(1, t - DUR(beat()))) t = DUR(beat()); }
   if (fade < 1) { const was = fade; fade = Math.min(1, fade + dt / FADE); if (was < 0 && fade >= 0) { fade = 0; cut(); } stageFade(); }
   if (fade >= 0) {
-    const night = beat().night || 0; let moved = false; if (rest < 1) { rest = Math.min(1, rest + dt / CLOSER); moved = true; } if (dark !== night) { dark = dark < night ? Math.min(night, dark + dt / 1.2) : Math.max(night, dark - dt / 1.2); moved = true; }
-    if (playing && !ended) year(beat()); if (moved) { look(); labels(); }
+    const night = beat().night || 0; let moved = false; if (rest < 1 && !held) { rest = Math.min(1, rest + dt / CLOSER); moved = true; } if (dark !== night) { dark = dark < night ? Math.min(night, dark + dt / 1.2) : Math.max(night, dark - dt / 1.2); moved = true; }
+    if (held || playing && !ended) year(beat()); if (moved) { look(); labels(); }
   }
-  if (playing) bars();
+  if (playing && !held) bars();
 }
 // One sentence on or back. True while there is one.
-function step(d, auto) {
+function step(d, spare) {
   let c = ci, b = bi + d; if (b < 0 || b >= chapters[c].beats.length) { do c += d; while (chapters[c] && !live(chapters[c])); if (!chapters[c]) { if (d > 0) finish(); return false; } b = d > 0 ? 0 : chapters[c].beats.length - 1; }
-  go(c, b); return true;
+  go(c, b, false, false, spare || 0); return true;
 }
-function finish() { pause(); ended = true; bars(); $('film').classList.add('over'); }
-function play() { if (ended || (bi === chapters[ci].beats.length - 1 && t >= DUR(beat()) && !chapters.slice(ci + 1).some(live))) { $('film').classList.remove('over'); return go(firstLive(), 0, true); } playing = true; $('film').classList.remove('over'); const b = $('filmPlay'); b.classList.add('on'); b.setAttribute('aria-label', 'Pause'); if (!calm) ST.scene().alive(true); }
+function finish() { pause(); ci = chapters.length - 1; bi = chapters[ci].beats.length - 1; t = DUR(beat()); over(true); bars(); }
+function over(v) { ended = v; $('film').classList.toggle('over', v); const b = $('filmPlay'); b.classList.toggle('again', v); if (v) b.setAttribute('aria-label', 'Replay'); else if (!playing) b.setAttribute('aria-label', 'Play'); }
+function play() { if (ended || (bi === chapters[ci].beats.length - 1 && t >= DUR(beat()) && !chapters.slice(ci + 1).some(live))) return go(firstLive(), 0, true); playing = true; over(false); const b = $('filmPlay'); b.classList.add('on'); b.setAttribute('aria-label', 'Pause'); if (!calm) ST.scene().alive(true); }
 function pause() { playing = false; const b = $('filmPlay'); if (b) { b.classList.remove('on'); b.setAttribute('aria-label', 'Play'); } if (ST.scene()) ST.scene().alive(false); }
-addEventListener('keydown', e => { if (!on || !$('film') || document.querySelector('dialog[open]')) return; if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1); else if (e.key === ' ' && !(e.target.closest && e.target.closest('button,a,input,select'))) { e.preventDefault(); if (playing) pause(); else play(); } });
+addEventListener('keydown', e => {
+  if (!on || !$('film') || e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]') || e.target.closest && e.target.closest('input,select')) return; const k = e.key;
+  if (k === ' ') { if (e.target.closest && e.target.closest('button,a')) return; if (playing) pause(); else play(); }
+  else if (k === 'ArrowRight' || k === 'ArrowLeft') { const d = k === 'ArrowRight' ? 1 : -1; if (e.shiftKey) chapter(d); else seek(now() + 5 * d); }
+  else if (k === 'ArrowUp' || k === '>') U.speed.step(1); else if (k === 'ArrowDown' || k === '<') U.speed.step(-1);
+  else if (k === 'Home') seek(0); else if (k === 'End') seek(total); else if (/^[1-9]$/.test(k) && chapters[k - 1] && live(chapters[k - 1])) seek(starts[k - 1][0]); else return;
+  e.preventDefault();
+});
 addEventListener('resize', () => { if (on && $('film') && base && to) { to = view(ci); look(); labels(); } });
 
 const tabWas = U.hooks.tab; U.hooks.tab = k => { if (on && k !== 'film') close(); tabWas(k); if (k === 'hello' && !$('helloStage')) hello(); if (k === 'plan') planScreen(); if (k === 'film' && (!on || !$('film') && !$('filmWait'))) open(); };
 U.hooks.scene = k => { if ((k === 'hello' || k === 'film') && cam) { aim(cam); yearNow = null; if (k === 'film' && chapters.length) { year(beat()); labels(); } ST.scene().alive(k === 'hello' || playing); } };
 const drawnWas = U.hooks.drawn; U.hooks.drawn = () => { drawnWas(); if (ST.tab() === 'hello') hello(); if (ST.tab() === 'plan') planScreen(); if (on && base && U.result() !== base) open(); };
-window.SunsteadFilm = { chapters: () => chapters, go: (id, b) => { const i = chapters.findIndex(c => c.id === id); go(i, b || 0, false, true); }, advance, cam: () => cam, rooms: () => { const F = gather(), per = F.per; return roomsOf(F, { doors: per(/^Interior doors/), outer: per(/^Exterior doors/), bath: per(/^(Shower units|Shower|Bathtub)/), toilet: per(/^(Urine-diverting|Flush) toilet/), base: per(/^Base cabinets/) }); }, play, pause, step, at: () => [chapters[ci].id, bi, t], playing: () => playing, on: () => on };
+window.SunsteadFilm = { chapters: () => chapters, go: (id, b) => { const i = chapters.findIndex(c => c.id === id); go(i, b || 0, false, true); }, advance, cam: () => cam, rooms: () => { const F = gather(), per = F.per; return roomsOf(F, { doors: per(/^Interior doors/), outer: per(/^Exterior doors/), bath: per(/^(Shower units|Shower|Bathtub)/), toilet: per(/^(Urine-diverting|Flush) toilet/), base: per(/^Base cabinets/) }); }, play, pause, step, at: () => [chapters[ci].id, bi, t], playing: () => playing, on: () => on, seek, now, total: () => total, starts: () => starts.map(s => s[0]), ended: () => ended, held: () => held, year: () => yearNow };
 })();
 </script>
 <script>// "How solid is each rule": every rule of the version 5 engine with its range and the
